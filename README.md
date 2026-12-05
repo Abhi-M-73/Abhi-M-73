@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=250&section=header&text=Abhishek%20Maddheshiya&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Frontend%20Engineer%20%7C%20React%20%26%20Web3%20Developer&descAlignY=60&descSize=18" width="100%" alt="Abhishek Maddheshiya Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=180&section=header&text=Abhishek%20Maddheshiya&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" alt="Abhishek Maddheshiya Banner"/>
 
 <!-- Dynamic Typing Intro -->
 <a href="https://git.io/typing-svg">
